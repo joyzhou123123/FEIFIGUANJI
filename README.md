@@ -7,6 +7,9 @@
 - [feifei-writing](skills/feifei-writing/SKILL.md)：定位、选题、真实叙事、专业内容与排课。
 - [feifei-research](skills/feifei-research/SKILL.md)：跨平台调研、话题核实与增长实验复盘。
 - [feifei-publishing](skills/feifei-publishing/SKILL.md)：真实素材去重、封面、多图、私密发布与核验。
+- [meiren-zhizhao](skills/meiren-zhizhao/SKILL.md)：清醒直接的分析风格与可执行建议。
+
+此前实际用过的其他技能原文和来源，见 [第三方技能说明](第三方技能说明.md)；每日调度、审核与私密发布步骤见 [自动化流程](自动化流程.md)。其中平台调研和图片技能需要各自依赖；此前的浏览器发布是由操作环境执行，不是仓库内开箱即用的机器人。
 
 ## 安装到 Codex
 
@@ -18,7 +21,10 @@ mkdir -p ~/.codex/skills
 cp -R FEIFIGUANJI/skills/feifei-writing ~/.codex/skills/
 cp -R FEIFIGUANJI/skills/feifei-research ~/.codex/skills/
 cp -R FEIFIGUANJI/skills/feifei-publishing ~/.codex/skills/
+cp -R FEIFIGUANJI/skills/meiren-zhizhao ~/.codex/skills/
 ```
+
+需要使用额外的第三方技能时，先查看[第三方技能说明](第三方技能说明.md)中的来源、许可和依赖，再将需要的技能目录复制到对应技能目录；重名技能只安装选定版本。Agent Reach 还需单独安装其 CLI，生图和调研能力也可能需要外部服务。
 
 如果这些目标目录已经存在，先检查其中是否有自己修改过的文件，再决定是否复制，避免覆盖。安装后开启新会话，让工具重新发现技能；也可以直接把仓库中的 `SKILL.md` 路径发给助手。其他支持 `SKILL.md` 的工具，请按其文档放入对应技能目录。
 
